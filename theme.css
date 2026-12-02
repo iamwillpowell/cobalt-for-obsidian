@@ -171,9 +171,11 @@ svg * {
 	--ribbon-background: var(--color-deep-blue);
 	--ribbon-background-collapsed: var(--color-deep-blue);
 
+	/*
 	--scrollbar-bg: var(--color-yellow);
 	--scrollbar-thumb-bg: rgba(var(--color-yellow-rgb), 0.5);
 	--scrollbar-active-thumb-bg: var(--color-yellow);
+	*/
 	--status-bar-background: var(--color-dark-blue);
 	--status-bar-border-color: var(--color-dark-blue);
 	--status-bar-text-color: #ffffff;
